@@ -1,19 +1,67 @@
-# btech2026taanisha-coder
-# 💫 About Me:
-i am currently working on crelo<br>
+# Hey there! 👋 I'm Taanisha Apte
 
+🎓 B.Tech Computer Science Engineering Student  
+💻 Exploring the world of Programming, Web Development & Artificial Intelligence.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@tanixxzz_44) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/taanisha anita apte) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Taanisha Apte) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:btech2026.taanishaa@isu.ac.in) 
+I enjoy learning new technologies, building practical projects, and turning ideas into working applications. Currently, I'm strengthening my programming fundamentals and exploring how AI can make everyday tasks smarter.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=btech2026taanisha-coder&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=btech2026taanisha-coder&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=btech2026taanisha-coder&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 🚀 About Me
+
+- 🎓 Computer Science Engineering student
+- 🌱 Currently learning Python, NumPy, Django and Web Development
+- 🤖 Interested in Generative AI, Machine Learning and AI-powered applications
+- 💡 Love experimenting with new tools and building creative projects
+- 🎯 Focused on improving my problem-solving and development skills
+
+## 🛠️ Tech Stack
+
+**Languages**
+- Python
+- HTML
+- CSS
+- JavaScript
+
+**Tools & Platforms**
+- Git & GitHub
+- VS Code
+- Google Colab
+- Figma
+
+**Currently Exploring**
+- NumPy
+- Django
+- Generative AI
+- Prompt Engineering
+
+## 📌 Featured Projects
+
+### 🌸 BloomAI
+An AI-powered social media content assistant designed to generate captions, hashtags, content ideas and help with content planning.
+
+### 📚 AI Visual Learning Resource Creator
+An interactive learning platform that uses AI-generated explanations and visual resources to make technical concepts easier to understand.
+
+### 🎬 Flikcora
+A movie discovery website featuring movie information, interactive cards and a watchlist.
+
+### ♟️ Chess Homepage
+A responsive chess-inspired homepage developed using HTML, CSS and JavaScript.
+
+### 🏢 Queueless
+A college administration website concept focused on simplifying student-related processes.
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=default)
+
+## 🌐 Connect With Me
+
+- LinkedIn: Taanisha Anita Apte
+- GitHub: [Visit my GitHub](https://github.com/taanishaapte-maker)
+- Email: btech2026.taanishaa@isu.ac.in
 
 ---
-[![](https://komarev.com/ghpvc/?username=btech2026taanisha-coder&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+⭐ *Always learning, always building, and always curious about what's next.*
